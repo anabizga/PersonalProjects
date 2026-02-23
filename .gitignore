@@ -45,3 +45,6 @@ build/
 [Uu]ser[Ss]ettings/
 [Bb]uild/
 [Bb]uilds/
+*.hdr
+*.fbx
+*.tga
